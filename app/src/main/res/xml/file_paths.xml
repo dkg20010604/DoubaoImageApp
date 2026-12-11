@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 系统相机 ACTION_IMAGE_CAPTURE 必须拿到一个可写的 content Uri；
+         这里只暴露应用私有缓存目录，拍照结果不进入相册、不产生持久中间文件。 -->
+    <cache-path name="camera" path="camera/" />
+</paths>
